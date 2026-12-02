@@ -1,0 +1,5 @@
+Lintang tanpa tanda minus (ditulis 'x° S') diubah ke negatif: 18 baris
+Format waktu tidak baku (titik/3 digit menit) diseragamkan: 9 baris
+Duplikat dihapus: 11-Sep MJW-SMD no.9
+IQR longitude: batas [117.1333, 117.2939] -> outlier: 16-Sep MJW-PAL no.8 (117.1194398)
+Total baris mentah: 32 -> bersih: 31
